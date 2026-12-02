@@ -77,14 +77,15 @@ Undergraduate research exploring mathematical representations of quantum systems
 
 | Category | Tools & Methods |
 |---|---|
-| Programming | Julia, Python |
+| Programming Languages | Julia, Python, C (Foundational) |
+| Databases & Querying | SQL (Foundational) |
 | Data Analysis & Visualization | pandas, NumPy, Matplotlib, Excel |
 | Scientific Computing | SciPy, LinearAlgebra, Distributions, StatsBase |
-| Mathematical Methods | Numerical Simulation, Monte Carlo Methods, Statistical Analysis |
+| Mathematical Methods | Mathematical Modeling, Numerical Simulation, Monte Carlo Methods, Statistical Analysis |
 | Machine Learning | Neural Networks, Dataset Generation, Data Preprocessing |
 | Quantum Computing | Qiskit, IBM Quantum, Quantum Circuit Simulation |
 | AI-Assisted Development | Google AI Studio, Gemini, Iterative Prompt Design |
-| Development Workflow | Git, GitHub, Jupyter, VS Code, Linux, LaTeX |
+| Development Workflow | Git, GitHub, Jupyter, VS Code, Linux, Bash, LaTeX |
 
 ---
 
